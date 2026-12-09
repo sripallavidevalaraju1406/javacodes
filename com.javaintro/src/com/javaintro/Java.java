@@ -1,6 +1,6 @@
 package com.javaintro;
 
-public class Bank {
+public class Java {
 
 	void setdetails() {
 		// TODO Auto-generated method stub
@@ -26,7 +26,7 @@ public class Bank {
 		
 	public static void main(String[] args)
 	{	
-		 Bank b = new Bank() ;
+		 Java b = new Java() ;
 		 b.setdetails() ; 
 
 	}
