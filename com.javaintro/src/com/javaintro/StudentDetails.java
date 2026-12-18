@@ -21,7 +21,7 @@ public class StudentDetails {
         System.out.println("Enter Student ID:");
         int id = sc.nextInt();
 
-        sc.nextLine(); // Consume the newline
+        sc.nextLine(); 
 
         System.out.println("Enter Student Name:");
         String name = sc.nextLine();
@@ -31,7 +31,7 @@ public class StudentDetails {
 
         StudentDetails s = new StudentDetails();
 
-        // Calling the method by passing arguments
+        
         s.displayStudentDetails(id, name, age);
 
         sc.close();
