@@ -12,7 +12,7 @@ public static void main(String[] args) {
 	}
 	
 	int missing_num = total_sum - actual_sum ; 
-   System.out.println("missing num from the array"+missing_num);
+   System.out.println("missing num from the array - "+missing_num);
 		
 		
 	}
